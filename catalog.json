@@ -1,0 +1,25 @@
+{
+  "format": "monetbox.theme-catalog",
+  "schemaVersion": 1,
+  "status": "preview",
+  "themes": [
+    {
+      "author": "MonetBox contributors",
+      "id": "harbor-glass",
+      "license": "MIT",
+      "name": "Harbor Glass",
+      "package": {
+        "bytes": 3055,
+        "path": "themes/harbor-glass/theme.monettheme",
+        "sha256": "1e97baadd4c81f24f1a25e00a614afaa7293eae2639773721e5bde9b56d343a5"
+      },
+      "preview": {
+        "bytes": 23109,
+        "height": 480,
+        "path": "themes/harbor-glass/preview.png",
+        "sha256": "d2b760fe946bb779c7a1587a8c5a233fc3aff92fd1b26c4948142998708f32b5",
+        "width": 864
+      }
+    }
+  ]
+}

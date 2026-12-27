@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Generated deterministically from themes. IDs must be unique and sorted; paths, bytes and digests must match repository files.",
+  "properties": {
+    "format": {
+      "const": "monetbox.theme-catalog"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "status": {
+      "const": "preview"
+    },
+    "themes": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "author": {
+            "maxLength": 80,
+            "minLength": 1,
+            "type": "string"
+          },
+          "id": {
+            "maxLength": 64,
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "license": {
+            "const": "MIT"
+          },
+          "name": {
+            "maxLength": 64,
+            "minLength": 1,
+            "type": "string"
+          },
+          "package": {
+            "additionalProperties": false,
+            "properties": {
+              "bytes": {
+                "maximum": 1600000,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "path": {
+                "pattern": "^themes/[a-z0-9]+(?:-[a-z0-9]+)*/theme\\.monettheme$",
+                "type": "string"
+              },
+              "sha256": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "bytes",
+              "sha256"
+            ],
+            "type": "object"
+          },
+          "preview": {
+            "additionalProperties": false,
+            "properties": {
+              "bytes": {
+                "maximum": 262144,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "height": {
+                "maximum": 960,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "path": {
+                "pattern": "^themes/[a-z0-9]+(?:-[a-z0-9]+)*/preview\\.png$",
+                "type": "string"
+              },
+              "sha256": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "width": {
+                "maximum": 960,
+                "minimum": 1,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "path",
+              "bytes",
+              "sha256",
+              "width",
+              "height"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "author",
+          "license",
+          "package",
+          "preview"
+        ],
+        "type": "object"
+      },
+      "maxItems": 200,
+      "type": "array"
+    }
+  },
+  "required": [
+    "format",
+    "schemaVersion",
+    "status",
+    "themes"
+  ],
+  "title": "Community catalog — preview v1",
+  "type": "object"
+}

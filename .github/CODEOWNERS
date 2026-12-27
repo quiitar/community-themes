@@ -1,0 +1,11 @@
+# Catalog submissions are reviewed separately from changes to the format or CI.
+/themes/ @quiitar
+/catalog.json @quiitar
+/schemas/ @quiitar
+/scripts/ @quiitar
+/tests/ @quiitar
+/.github/ @quiitar
+/docs/ @quiitar
+/LICENSE @quiitar
+/ATTRIBUTION.md @quiitar
+/CONTRIBUTING.md @quiitar

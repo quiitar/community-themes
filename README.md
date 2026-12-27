@@ -1,2 +1,60 @@
-# community-themes
-Community-maintained themes for MonetBox — declarative theme packages, previews and validation.
+<div align="center">
+
+# MonetBox · Community Themes
+
+**Your connection, in your colors.**
+
+A community gallery for personal appearance profiles.
+
+[Русский](README.ru.md) · [MonetBox](https://github.com/quiitar/MonetBox) · [Format v1](docs/FORMAT.md) · [Contribute](CONTRIBUTING.md)
+
+</div>
+
+> [!IMPORTANT]
+> **Format preview, not an app feature yet.** Theme Studio and community installation are not implemented or supported by a released MonetBox build at this stage. These examples define a proposed portable format; it may change before compatibility is guaranteed. Don't treat a downloaded file as installable today.
+
+## Gallery
+
+### Harbor Glass
+
+![Harbor Glass concept: light, dark, and pure black AMOLED](themes/harbor-glass/preview.png)
+
+A cool mist-blue palette with muted olive and warm brass accents. Three independent modes, expressive shapes, soft corners and restrained motion. Original, generated concept art; not an application screenshot.
+
+[Theme source](themes/harbor-glass/theme.monettheme) · [Author and license](themes/harbor-glass/metadata.json)
+
+## What belongs here
+
+| Appearance | What stays private |
+| --- | --- |
+| Independent light, dark and optional pure-black AMOLED variants | VPN, routing, accounts, subscriptions and provider configuration |
+| Material color roles and a device-color or seed baseline | Credentials, HWID, request headers and network settings |
+| Bounded shape, spacing, dock, hero, font and motion preferences | Scripts, plugins, downloaded fonts, external image addresses |
+| Optional static, bounded, hashed PNG backgrounds | EXIF, filesystem paths, tracking links, animated or executable assets |
+
+Themes are data, never executable packages. The catalog is a static [JSON index](catalog.json), with a relative path, exact byte size and SHA-256 for each package and preview. Hashes identify the reviewed bytes; they don't prove authorship, trust or app compatibility.
+
+## Make a theme
+
+1. Read the [preview format](docs/FORMAT.md) and copy the [demo](themes/harbor-glass/theme.monettheme).
+2. Choose a unique slug, original title, colors and bounded preferences.
+3. Add the three files described in [Contributing](CONTRIBUTING.md).
+4. Run the offline checker and submit for review.
+
+```sh
+python3 -B scripts/check_catalog.py --write
+python3 -B scripts/check_catalog.py --check
+python3 -B -m unittest discover -s tests -v
+```
+
+No packages to install, no secrets, no service to start. The same read-only checks run in CI; contributors never need to run a theme.
+
+- [Portable manifest schema](schemas/monettheme-v1.schema.json)
+- [Attribution schema](schemas/metadata-v1.schema.json)
+- [Catalog schema](schemas/catalog-v1.schema.json)
+
+## License
+
+[MIT](LICENSE) · [Attribution](ATTRIBUTION.md)
+
+Only submit original material or material you have permission to distribute under the repository license. Community review is not a security guarantee. A future app must validate and preview a theme locally and require explicit approval before applying it.

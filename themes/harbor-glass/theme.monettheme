@@ -1,0 +1,101 @@
+{
+  "format": "monetbox.theme",
+  "schemaVersion": 1,
+  "name": "Harbor Glass",
+  "appearance": {
+    "shapeFamily": "expressive",
+    "cornerRadiusDp": 26,
+    "density": "comfortable",
+    "spacingDp": 12,
+    "dock": "mattePill",
+    "hero": "cookie",
+    "font": "onest",
+    "emphasis": "normal",
+    "motion": "subtle",
+    "cardOpacityPermille": 1000,
+    "backdropOpacityPermille": 0
+  },
+  "variants": {
+    "light": {
+      "source": "seed",
+      "seed": "#176C78",
+      "roles": {
+        "surface": "#F6FBFC",
+        "surfaceContainerLowest": "#FFFFFF",
+        "surfaceContainerLow": "#EDF5F6",
+        "surfaceContainer": "#E6F0F1",
+        "surfaceContainerHigh": "#DFEAEC",
+        "surfaceContainerHighest": "#D8E4E6",
+        "onSurface": "#17292C",
+        "onSurfaceVariant": "#3E575A",
+        "outline": "#4F676A",
+        "primary": "#00545D",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#C3ECF1",
+        "onPrimaryContainer": "#07333A",
+        "secondary": "#4C5F3A",
+        "onSecondary": "#FFFFFF",
+        "secondaryContainer": "#DCE9CB",
+        "onSecondaryContainer": "#203417",
+        "tertiary": "#73531F",
+        "onTertiary": "#FFFFFF",
+        "tertiaryContainer": "#F7E3BA",
+        "onTertiaryContainer": "#382505"
+      }
+    },
+    "dark": {
+      "source": "seed",
+      "seed": "#86D4DE",
+      "roles": {
+        "surface": "#121D20",
+        "surfaceContainerLowest": "#101B1D",
+        "surfaceContainerLow": "#172629",
+        "surfaceContainer": "#1D2D30",
+        "surfaceContainerHigh": "#233336",
+        "surfaceContainerHighest": "#293B3E",
+        "onSurface": "#EAF6F7",
+        "onSurfaceVariant": "#C6D8DB",
+        "outline": "#B0C7CA",
+        "primary": "#8CDBE3",
+        "onPrimary": "#0B363B",
+        "primaryContainer": "#1D4D52",
+        "onPrimaryContainer": "#D6F5F7",
+        "secondary": "#B6D49C",
+        "onSecondary": "#233518",
+        "secondaryContainer": "#3A502B",
+        "onSecondaryContainer": "#E3F3D0",
+        "tertiary": "#E9C98F",
+        "onTertiary": "#49320D",
+        "tertiaryContainer": "#60471B",
+        "onTertiaryContainer": "#F9E5BC"
+      }
+    },
+    "amoled": {
+      "source": "seed",
+      "seed": "#86D4DE",
+      "roles": {
+        "surface": "#000000",
+        "surfaceContainerLowest": "#000000",
+        "surfaceContainerLow": "#101B1D",
+        "surfaceContainer": "#162326",
+        "surfaceContainerHigh": "#1D3034",
+        "surfaceContainerHighest": "#23383B",
+        "onSurface": "#EAF6F7",
+        "onSurfaceVariant": "#C6D8DB",
+        "outline": "#B0C7CA",
+        "primary": "#8CDBE3",
+        "onPrimary": "#0B363B",
+        "primaryContainer": "#1D4D52",
+        "onPrimaryContainer": "#D6F5F7",
+        "secondary": "#B6D49C",
+        "onSecondary": "#233518",
+        "secondaryContainer": "#3A502B",
+        "onSecondaryContainer": "#E3F3D0",
+        "tertiary": "#E9C98F",
+        "onTertiary": "#49320D",
+        "tertiaryContainer": "#60471B",
+        "onTertiaryContainer": "#F9E5BC"
+      }
+    }
+  }
+}
