@@ -17,7 +17,7 @@ themes/<theme-id>/
   preview.png
 ```
 
-- `theme.monettheme`：符合[格式 v1](FORMAT.zh-CN.md)的严格 UTF-8 JSON。
+- `theme.monettheme`：符合[格式 v1](FORMAT.zh-CN.md)的严格 UTF-8 JSON。[个性化 v2](FORMAT-v2.zh-CN.md)及[交互反馈 v3](FORMAT-v3.zh-CN.md)参考格式仅供校验器进行本地测试。维护者单独审核客户端兼容性及媒体权利前，暂缓将 v2/v3 主题加入画廊。仅可使用原创或有权按 AGPL-3.0-only 分发的音频，不得分享私密录音。
 - `metadata.json`：内容必须为 `{"author":"Your public name","license":"AGPL-3.0-only"}` 这一结构。可以使用公开的笔名，请勿填写电子邮箱、链接或私人文件路径。
 - `preview.png`：你自己制作的静态、规范化 RGB/RGBA8 PNG，最大 256 KiB，单边最长 960 像素，总像素数不超过 600,000。应展示主题实际声明的变体；设计概念图须明确标注，不能冒充应用截图。不得包含隐私数据、他人的品牌素材或元数据。
 

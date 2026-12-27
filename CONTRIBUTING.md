@@ -17,7 +17,7 @@ themes/<theme-id>/
   preview.png
 ```
 
-- `theme.monettheme`: strict UTF-8 JSON per [Format v1](docs/FORMAT.md).
+- `theme.monettheme`: strict UTF-8 JSON per [Format v1](docs/FORMAT.md). [Personalization v2](docs/FORMAT-v2.md) and [interaction feedback v3](docs/FORMAT-v3.md) are available in the reference validator for local tests only; hold v2/v3 gallery submissions until maintainers independently review client compatibility and media rights. Only submit original audio or audio you have permission to distribute under AGPL-3.0-only; never share private recordings.
 - `metadata.json`: exactly `{"author":"Your public name","license":"AGPL-3.0-only"}`. Use a public pseudonym if preferred; no email address, link or personal path.
 - `preview.png`: your own static, canonical RGB/RGBA8 PNG, maximum 256 KiB, 960 px per side and 600,000 pixels. Show the actual declared variants; label design illustrations, not real app screenshots. No private data, copied brand assets or metadata.
 

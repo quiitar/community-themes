@@ -1,0 +1,2936 @@
+{
+  "appearance": {
+    "backdropOpacityPermille": 120,
+    "cardOpacityPermille": 1000,
+    "cornerRadiusDp": 26,
+    "density": "comfortable",
+    "dock": "mattePill",
+    "emphasis": "normal",
+    "font": "onest",
+    "hero": "cookie",
+    "motion": "subtle",
+    "shapeFamily": "expressive",
+    "spacingDp": 12
+  },
+  "feedback": {
+    "actions": {
+      "adapters.detail": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "adapters.refresh": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "adapters.select": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "changelog.version": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.back": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.checkbox": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.copy": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.expand": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.generic": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.longPress": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.menu": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.picker": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.radio": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.slider": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.submit": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.switch": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "common.tap": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "device.copyHwid": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "device.headersExpand": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "device.importHwid": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "device.regenerateHwid": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.cancel": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.connect": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.connected": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.connectionTools": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.disconnect": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.disconnected": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.generic": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.pingTest": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.routePicker": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.routingMode": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.selectRoute": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.stop": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home.trafficDetails": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "nav.generic": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "nav.home": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "nav.servers": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "nav.settings": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "node.autoSelect": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "node.detail": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "node.menu": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "node.ping": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "node.pingAll": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "node.select": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "overlays.dialogCancel": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "overlays.generic": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "overlays.menuSelect": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "overlays.sheetDismiss": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "overlays.sheetOpen": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "overlays.sheetTab": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "servers.filter": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "servers.generic": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "servers.nodesTab": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "servers.search": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "servers.sourcesTab": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.accent": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.adapters": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.advanced": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.appearance": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.appearanceMode": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.connection": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.device": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.diagnostics": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.dynamicColor": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.generic": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.routing": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.studio": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings.updateChannel": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.add": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.detail": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.edit": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.importClipboard": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.importLink": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.importQr": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.menu": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.refreshAll": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.refreshOne": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.reorder": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "source.toggle": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.apply": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.browseCommunity": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.compare": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.create": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.editField": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.export": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.generic": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.import": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.preview": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.redo": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.reset": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.save": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.selectComponent": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.selectTheme": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio.undo": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      }
+    },
+    "clips": {
+      "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe": {
+        "bytes": 1004,
+        "data": "UklGRuQDAABXQVZFZm10IBAAAAABAAEAwF0AAIC7AAACABAAZGF0YcADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "mimeType": "audio/wav",
+        "sampleCount": 480,
+        "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe"
+      }
+    },
+    "defaults": {
+      "haptic": {
+        "mode": "pattern",
+        "pulses": {
+          "p1": {
+            "amplitudePermille": 400,
+            "durationMs": 20,
+            "gapAfterMs": 15
+          },
+          "p2": {
+            "amplitudePermille": 400,
+            "durationMs": 20,
+            "gapAfterMs": 15
+          },
+          "p3": {
+            "amplitudePermille": 400,
+            "durationMs": 20,
+            "gapAfterMs": 0
+          }
+        }
+      },
+      "sound": {
+        "mode": "clip",
+        "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+        "volumePermille": 350
+      }
+    },
+    "groups": {
+      "common": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "home": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "navigation": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "overlays": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "servers": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "settings": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      },
+      "studio": {
+        "haptic": {
+          "mode": "pattern",
+          "pulses": {
+            "p1": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p2": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 15
+            },
+            "p3": {
+              "amplitudePermille": 400,
+              "durationMs": 20,
+              "gapAfterMs": 0
+            }
+          }
+        },
+        "sound": {
+          "mode": "clip",
+          "sha256": "3c8a3ca7626036d3b899ec58e9f365d6a7805da884ea3192ee6fbd19e1ecb5fe",
+          "volumePermille": 350
+        }
+      }
+    }
+  },
+  "format": "monetbox.theme",
+  "name": "Harbor Glass · Studio",
+  "personalization": {
+    "components": {
+      "card": {
+        "cornerRadiusDp": 32,
+        "paddingDp": 18,
+        "shapeFamily": "soft"
+      },
+      "dockIndicator": {
+        "cornerRadiusDp": 14
+      },
+      "hero": {
+        "connectedShape": "cookie",
+        "cookieAmplitudePermille": 60,
+        "cookieLobes": 10,
+        "idleShape": "rounded"
+      },
+      "island": {
+        "minRowHeightDp": 48,
+        "seamDp": 8
+      }
+    },
+    "labels": {
+      "home.connectAlias": {
+        "en": "Go online",
+        "ru": "В путь",
+        "zh": "畅连"
+      },
+      "nav.home": {
+        "en": "My home",
+        "ru": "Мой экран",
+        "zh": "我的首页"
+      },
+      "settings.studio": {
+        "en": "Studio",
+        "ru": "Студия",
+        "zh": "主题工作室"
+      }
+    },
+    "motion": {
+      "press": {
+        "durationPermille": 750,
+        "enabled": true,
+        "intensityPermille": 800,
+        "spatialStyle": "settle"
+      },
+      "refresh": {
+        "enabled": false
+      }
+    }
+  },
+  "schemaVersion": 3,
+  "variants": {
+    "amoled": {
+      "roles": {
+        "onPrimary": "#0B363B",
+        "onPrimaryContainer": "#D6F5F7",
+        "onSecondary": "#233518",
+        "onSecondaryContainer": "#E3F3D0",
+        "onSurface": "#EAF6F7",
+        "onSurfaceVariant": "#C6D8DB",
+        "onTertiary": "#49320D",
+        "onTertiaryContainer": "#F9E5BC",
+        "outline": "#B0C7CA",
+        "primary": "#8CDBE3",
+        "primaryContainer": "#1D4D52",
+        "secondary": "#B6D49C",
+        "secondaryContainer": "#3A502B",
+        "surface": "#000000",
+        "surfaceContainer": "#162326",
+        "surfaceContainerHigh": "#1D3034",
+        "surfaceContainerHighest": "#23383B",
+        "surfaceContainerLow": "#101B1D",
+        "surfaceContainerLowest": "#000000",
+        "tertiary": "#E9C98F",
+        "tertiaryContainer": "#60471B"
+      },
+      "seed": "#86D4DE",
+      "source": "seed"
+    },
+    "dark": {
+      "background": {
+        "bytes": 74,
+        "data": "iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAYAAABytg0kAAAAEUlEQVR4nGMQUDL+D8IMMAYALGYFkeNaTCoAAAAASUVORK5CYII=",
+        "height": 2,
+        "mimeType": "image/png",
+        "sha256": "b5de1f185f135af20f503c3c9712f38d87f92a074ce5f79499db678c6aef317b",
+        "width": 2
+      },
+      "roles": {
+        "onPrimary": "#0B363B",
+        "onPrimaryContainer": "#D6F5F7",
+        "onSecondary": "#233518",
+        "onSecondaryContainer": "#E3F3D0",
+        "onSurface": "#EAF6F7",
+        "onSurfaceVariant": "#C6D8DB",
+        "onTertiary": "#49320D",
+        "onTertiaryContainer": "#F9E5BC",
+        "outline": "#B0C7CA",
+        "primary": "#8CDBE3",
+        "primaryContainer": "#1D4D52",
+        "secondary": "#B6D49C",
+        "secondaryContainer": "#3A502B",
+        "surface": "#121D20",
+        "surfaceContainer": "#1D2D30",
+        "surfaceContainerHigh": "#233336",
+        "surfaceContainerHighest": "#293B3E",
+        "surfaceContainerLow": "#172629",
+        "surfaceContainerLowest": "#101B1D",
+        "tertiary": "#E9C98F",
+        "tertiaryContainer": "#60471B"
+      },
+      "seed": "#86D4DE",
+      "source": "seed"
+    },
+    "light": {
+      "background": {
+        "bytes": 73,
+        "data": "iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAAEElEQVR4nGMILe8AIgYIBQAkcgVRYcxZygAAAABJRU5ErkJggg==",
+        "height": 2,
+        "mimeType": "image/png",
+        "sha256": "ab3c570f8519c28b2175396673e224d89f20b836b2f121c3eaa5183eca2a135d",
+        "width": 2
+      },
+      "roles": {
+        "onPrimary": "#FFFFFF",
+        "onPrimaryContainer": "#07333A",
+        "onSecondary": "#FFFFFF",
+        "onSecondaryContainer": "#203417",
+        "onSurface": "#17292C",
+        "onSurfaceVariant": "#3E575A",
+        "onTertiary": "#FFFFFF",
+        "onTertiaryContainer": "#382505",
+        "outline": "#4F676A",
+        "primary": "#00545D",
+        "primaryContainer": "#C3ECF1",
+        "secondary": "#4C5F3A",
+        "secondaryContainer": "#DCE9CB",
+        "surface": "#F6FBFC",
+        "surfaceContainer": "#E6F0F1",
+        "surfaceContainerHigh": "#DFEAEC",
+        "surfaceContainerHighest": "#D8E4E6",
+        "surfaceContainerLow": "#EDF5F6",
+        "surfaceContainerLowest": "#FFFFFF",
+        "tertiary": "#73531F",
+        "tertiaryContainer": "#F7E3BA"
+      },
+      "seed": "#176C78",
+      "source": "seed"
+    }
+  }
+}

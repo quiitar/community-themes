@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Only generated when at least one package is v3. Every entry states its actual schemaVersion; version-specific package byte cap. Exact file metadata, ordering and uniqueness require scripts/check_catalog.py.",
+  "properties": {
+    "format": {
+      "const": "monetbox.theme-catalog"
+    },
+    "schemaVersion": {
+      "const": 3
+    },
+    "status": {
+      "const": "preview"
+    },
+    "themes": {
+      "contains": {
+        "properties": {
+          "themeSchemaVersion": {
+            "const": 3
+          }
+        },
+        "required": [
+          "themeSchemaVersion"
+        ]
+      },
+      "items": {
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "themeSchemaVersion": {
+                  "enum": [
+                    1,
+                    2
+                  ]
+                }
+              },
+              "required": [
+                "themeSchemaVersion"
+              ]
+            },
+            "then": {
+              "properties": {
+                "package": {
+                  "properties": {
+                    "bytes": {
+                      "maximum": 1600000
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "properties": {
+          "author": {
+            "maxLength": 80,
+            "minLength": 1,
+            "type": "string"
+          },
+          "id": {
+            "maxLength": 64,
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "license": {
+            "const": "AGPL-3.0-only"
+          },
+          "name": {
+            "maxLength": 64,
+            "minLength": 1,
+            "type": "string"
+          },
+          "package": {
+            "additionalProperties": false,
+            "properties": {
+              "bytes": {
+                "maximum": 4194304,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "path": {
+                "pattern": "^themes/[a-z0-9]+(?:-[a-z0-9]+)*/theme\\.monettheme$",
+                "type": "string"
+              },
+              "sha256": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "bytes",
+              "sha256"
+            ],
+            "type": "object"
+          },
+          "preview": {
+            "additionalProperties": false,
+            "properties": {
+              "bytes": {
+                "maximum": 262144,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "height": {
+                "maximum": 960,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "path": {
+                "pattern": "^themes/[a-z0-9]+(?:-[a-z0-9]+)*/preview\\.png$",
+                "type": "string"
+              },
+              "sha256": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "width": {
+                "maximum": 960,
+                "minimum": 1,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "path",
+              "bytes",
+              "sha256",
+              "width",
+              "height"
+            ],
+            "type": "object"
+          },
+          "themeSchemaVersion": {
+            "enum": [
+              1,
+              2,
+              3
+            ],
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "author",
+          "license",
+          "package",
+          "preview",
+          "themeSchemaVersion"
+        ],
+        "type": "object"
+      },
+      "maxItems": 200,
+      "type": "array"
+    }
+  },
+  "required": [
+    "format",
+    "schemaVersion",
+    "status",
+    "themes"
+  ],
+  "title": "Community catalog \u2014 preview reference v3 (mixed package versions)",
+  "type": "object"
+}

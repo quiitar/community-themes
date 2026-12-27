@@ -8,18 +8,18 @@ A community gallery for personal appearance profiles.
 
 **English** · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
 
-[MonetBox](https://github.com/quiitar/MonetBox) · [Format v1](docs/FORMAT.md) · [Contribute](CONTRIBUTING.md)
+[MonetBox](https://github.com/quiitar/MonetBox) · [Format v1](docs/FORMAT.md) · [Personalization v2 reference](docs/FORMAT-v2.md) · [Interaction feedback v3 reference](docs/FORMAT-v3.md) · [Contribute](CONTRIBUTING.md)
 
 <p><img src="https://img.shields.io/badge/Preview-v1-587377?style=flat-square" alt="Format preview"> <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-925A47?style=flat-square" alt="AGPL-3.0-only"></a></p>
 
 </div>
 
 > [!IMPORTANT]
-> **Format v1 preview, not a stable app feature.** The current stable MonetBox APK does not support Theme Studio or community theme installation. The public gallery contains v1 format examples only; don’t treat a downloaded file as ready to install.
+> **Format v1 preview, not a stable app feature.** The current stable MonetBox APK (v2.27.3) does not support Theme Studio or community theme installation. The public gallery contains v1 format examples only; don’t treat a downloaded file as ready to install.
 
 ## What’s in development
 
-The [Theme Studio development guide](https://github.com/quiitar/MonetBox/blob/main/docs/THEME_STUDIO.md) explains the visual editor, preview, save and apply workflow. Personal sounds, vibration and per-action feedback (format v3) are also in development. These feedback packages are not published or accepted by the current v1 catalog. Feedback approval is local to the device and applied revision, never transferred with a theme.
+The [Theme Studio development guide](https://github.com/quiitar/MonetBox/blob/main/docs/THEME_STUDIO.md) explains the visual editor, preview, save and apply workflow. The offline [personalization v2](docs/FORMAT-v2.md) and [interaction feedback v3](docs/FORMAT-v3.md) references, including schemas, a validator and synthetic test fixtures, are available for local compatibility testing. V2 adds labels, component geometry and motion; v3 adds personal sounds, vibration and per-action feedback. The reference fixtures are verified against the beta source codec, not a published APK. The public catalog remains v1 and contains no v2/v3 entries; this is neither a beta APK release announcement nor a stable installation claim. Feedback approval is local to the device and applied revision, never transferred with a theme.
 
 For subscription compatibility, use [Community Payloads](https://github.com/quiitar/community-payloads). A `.monettheme` changes appearance; it does not contain an adapter, a subscription or network credentials.
 
@@ -59,9 +59,9 @@ python3 -B -m unittest discover -s tests -v
 
 No packages to install, no secrets, no service to start. The same read-only checks run in CI; contributors never need to run a theme.
 
-- [Portable manifest schema](schemas/monettheme-v1.schema.json)
+- Portable manifest schemas: [v1](schemas/monettheme-v1.schema.json) · [v2](schemas/monettheme-v2.schema.json) · [v3](schemas/monettheme-v3.schema.json)
 - [Attribution schema](schemas/metadata-v1.schema.json)
-- [Catalog schema](schemas/catalog-v1.schema.json)
+- Catalog schemas: [v1](schemas/catalog-v1.schema.json) · [v2](schemas/catalog-v2.schema.json) · [v3](schemas/catalog-v3.schema.json)
 
 ## MonetBox projects
 

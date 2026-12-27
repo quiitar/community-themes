@@ -8,18 +8,18 @@
 
 [English](README.md) · [Русский](README.ru.md) · **简体中文**
 
-[MonetBox](https://github.com/quiitar/MonetBox) · [格式 v1](docs/FORMAT.zh-CN.md) · [贡献主题](docs/CONTRIBUTING.zh-CN.md)
+[MonetBox](https://github.com/quiitar/MonetBox) · [格式 v1](docs/FORMAT.zh-CN.md) · [个性化 v2 参考](docs/FORMAT-v2.zh-CN.md) · [交互反馈 v3 参考](docs/FORMAT-v3.zh-CN.md) · [贡献主题](docs/CONTRIBUTING.zh-CN.md)
 
 <p><img src="https://img.shields.io/badge/Preview-v1-587377?style=flat-square" alt="格式预览"> <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-925A47?style=flat-square" alt="AGPL-3.0-only"></a></p>
 
 </div>
 
 > [!IMPORTANT]
-> **这是 v1 格式预览，而非稳定版功能。** 当前 MonetBox 稳定版 APK 不支持主题工作室或安装社区主题。公开画廊仅包含 v1 格式示例；请勿把下载的文件视为可直接安装的主题。
+> **这是 v1 格式预览，而非稳定版功能。** 当前 MonetBox 稳定版 APK（v2.27.3）不支持主题工作室或安装社区主题。公开画廊仅包含 v1 格式示例；请勿把下载的文件视为可直接安装的主题。
 
 ## 正在开发的功能
 
-[主题工作室开发指南](https://github.com/quiitar/MonetBox/blob/main/docs/THEME_STUDIO.zh-CN.md)介绍可视化编辑器、预览、保存和应用流程。个性化声音、振动及单项操作反馈（v3 格式）也在开发中。当前 v1 目录尚不发布或接受此类反馈主题包。反馈授权仅限本机和已应用的特定版本，不随主题转移。
+[主题工作室开发指南](https://github.com/quiitar/MonetBox/blob/main/docs/THEME_STUDIO.zh-CN.md)介绍可视化编辑器、预览、保存和应用流程。现已公开[个性化 v2](docs/FORMAT-v2.zh-CN.md)和[交互反馈 v3](docs/FORMAT-v3.zh-CN.md)的离线参考格式，以及其 JSON Schema、校验器和合成测试夹具，供本地兼容性测试。v2 添加标签、组件几何设置及动效；v3 添加个性化声音、振动及单项操作反馈。参考夹具已与 beta 源码中的编解码器交叉验证，而非已发布的 APK。公开目录仍为 v1，不包含 v2/v3 条目；这不是 beta APK 发布公告，也不代表稳定版 APK 支持安装。反馈授权仅限本机和已应用的特定版本，不随主题转移。
 
 如需提高订阅兼容性，请使用 [Community Payloads](https://github.com/quiitar/community-payloads)。`.monettheme` 文件用于修改外观，不包含适配器、订阅或网络凭据。
 
@@ -59,9 +59,9 @@ python3 -B -m unittest discover -s tests -v
 
 无需安装额外依赖、配置密钥或启动服务。CI 执行同样的只读检查；贡献者不需要运行主题内容。
 
-- [可移植主题清单的 JSON Schema](schemas/monettheme-v1.schema.json)
+- 可移植主题清单的 JSON Schema: [v1](schemas/monettheme-v1.schema.json) · [v2](schemas/monettheme-v2.schema.json) · [v3](schemas/monettheme-v3.schema.json)
 - [作者署名的 JSON Schema](schemas/metadata-v1.schema.json)
-- [目录索引的 JSON Schema](schemas/catalog-v1.schema.json)
+- 目录索引的 JSON Schema: [v1](schemas/catalog-v1.schema.json) · [v2](schemas/catalog-v2.schema.json) · [v3](schemas/catalog-v3.schema.json)
 
 ## MonetBox 项目
 

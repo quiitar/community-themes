@@ -1,0 +1,871 @@
+{
+  "$defs": {
+    "amoled": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "source": {
+                "const": "device"
+              }
+            }
+          },
+          "then": {
+            "not": {
+              "required": [
+                "roles"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "roles": {
+              "properties": {
+                "surface": {
+                  "const": "#000000"
+                },
+                "surfaceContainerLowest": {
+                  "const": "#000000"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "properties": {
+        "roles": {
+          "$ref": "#/$defs/roles"
+        },
+        "seed": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "seed",
+            "device"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "seed"
+      ],
+      "type": "object"
+    },
+    "background": {
+      "additionalProperties": false,
+      "properties": {
+        "bytes": {
+          "maximum": 524288,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "data": {
+          "contentEncoding": "base64",
+          "contentMediaType": "image/png",
+          "maxLength": 699052,
+          "minLength": 4,
+          "pattern": "^[A-Za-z0-9+/]+={0,2}$",
+          "type": "string"
+        },
+        "height": {
+          "maximum": 1600,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "mimeType": {
+          "const": "image/png"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "width": {
+          "maximum": 1600,
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "mimeType",
+        "bytes",
+        "sha256",
+        "width",
+        "height",
+        "data"
+      ],
+      "type": "object"
+    },
+    "componentDockIndicator": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "cornerRadiusDp": {
+          "maximum": 16,
+          "minimum": 12,
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "componentHero": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "connectedShape": {
+          "enum": [
+            "cookie",
+            "squircle",
+            "rounded"
+          ],
+          "type": "string"
+        },
+        "cookieAmplitudePermille": {
+          "maximum": 60,
+          "minimum": 30,
+          "type": "integer"
+        },
+        "cookieLobes": {
+          "maximum": 10,
+          "minimum": 6,
+          "type": "integer"
+        },
+        "gapDp": {
+          "maximum": 16,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "idleShape": {
+          "enum": [
+            "cookie",
+            "squircle",
+            "rounded"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "componentIsland": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "cornerRadiusDp": {
+          "maximum": 32,
+          "minimum": 16,
+          "type": "integer"
+        },
+        "gapDp": {
+          "maximum": 16,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "minRowHeightDp": {
+          "maximum": 72,
+          "minimum": 48,
+          "type": "integer"
+        },
+        "paddingDp": {
+          "maximum": 24,
+          "minimum": 8,
+          "type": "integer"
+        },
+        "seamDp": {
+          "maximum": 12,
+          "minimum": 4,
+          "type": "integer"
+        },
+        "shapeFamily": {
+          "enum": [
+            "rounded",
+            "soft",
+            "expressive"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "componentNodeRow": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "cornerRadiusDp": {
+          "maximum": 32,
+          "minimum": 16,
+          "type": "integer"
+        },
+        "gapDp": {
+          "maximum": 16,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "minRowHeightDp": {
+          "maximum": 72,
+          "minimum": 48,
+          "type": "integer"
+        },
+        "paddingDp": {
+          "maximum": 24,
+          "minimum": 8,
+          "type": "integer"
+        },
+        "shapeFamily": {
+          "enum": [
+            "rounded",
+            "soft",
+            "expressive"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "componentStandard": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "cornerRadiusDp": {
+          "maximum": 32,
+          "minimum": 16,
+          "type": "integer"
+        },
+        "gapDp": {
+          "maximum": 16,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "paddingDp": {
+          "maximum": 24,
+          "minimum": 8,
+          "type": "integer"
+        },
+        "shapeFamily": {
+          "enum": [
+            "rounded",
+            "soft",
+            "expressive"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "localizedLabel20": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "en": {
+          "maxLength": 20,
+          "minLength": 1,
+          "type": "string"
+        },
+        "ru": {
+          "maxLength": 20,
+          "minLength": 1,
+          "type": "string"
+        },
+        "zh": {
+          "maxLength": 20,
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "localizedLabel32": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "en": {
+          "maxLength": 32,
+          "minLength": 1,
+          "type": "string"
+        },
+        "ru": {
+          "maxLength": 32,
+          "minLength": 1,
+          "type": "string"
+        },
+        "zh": {
+          "maxLength": 32,
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "motionRefresh": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "durationPermille": {
+          "maximum": 1250,
+          "minimum": 750,
+          "type": "integer"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "intensityPermille": {
+          "maximum": 1000,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "motionSpatial": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "durationPermille": {
+          "maximum": 1250,
+          "minimum": 750,
+          "type": "integer"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "intensityPermille": {
+          "maximum": 1000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "spatialStyle": {
+          "enum": [
+            "spring",
+            "settle"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "personalization": {
+      "additionalProperties": false,
+      "properties": {
+        "components": {
+          "additionalProperties": false,
+          "properties": {
+            "card": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "dockIndicator": {
+              "$ref": "#/$defs/componentDockIndicator"
+            },
+            "dockSurface": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "hero": {
+              "$ref": "#/$defs/componentHero"
+            },
+            "island": {
+              "$ref": "#/$defs/componentIsland"
+            },
+            "nodeRow": {
+              "$ref": "#/$defs/componentNodeRow"
+            },
+            "routeCard": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "sheet": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "snack": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "sourceCard": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "titlePill": {
+              "$ref": "#/$defs/componentStandard"
+            }
+          },
+          "type": "object"
+        },
+        "labels": {
+          "additionalProperties": false,
+          "properties": {
+            "home.connectAlias": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "home.disconnectAlias": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "nav.home": {
+              "$ref": "#/$defs/localizedLabel20"
+            },
+            "nav.servers": {
+              "$ref": "#/$defs/localizedLabel20"
+            },
+            "nav.settings": {
+              "$ref": "#/$defs/localizedLabel20"
+            },
+            "servers.tabNodes": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "servers.tabSources": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "settings.appearance": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "settings.studio": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "source.addAlias": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "source.refreshAlias": {
+              "$ref": "#/$defs/localizedLabel32"
+            }
+          },
+          "type": "object"
+        },
+        "motion": {
+          "additionalProperties": false,
+          "properties": {
+            "expand": {
+              "$ref": "#/$defs/motionSpatial"
+            },
+            "hero": {
+              "$ref": "#/$defs/motionSpatial"
+            },
+            "nav": {
+              "$ref": "#/$defs/motionSpatial"
+            },
+            "press": {
+              "$ref": "#/$defs/motionSpatial"
+            },
+            "refresh": {
+              "$ref": "#/$defs/motionRefresh"
+            },
+            "reorder": {
+              "$ref": "#/$defs/motionSpatial"
+            },
+            "sheets": {
+              "$ref": "#/$defs/motionSpatial"
+            }
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "labels",
+        "components",
+        "motion"
+      ],
+      "type": "object"
+    },
+    "roles": {
+      "additionalProperties": false,
+      "dependentRequired": {
+        "onPrimary": [
+          "primary"
+        ],
+        "onPrimaryContainer": [
+          "primaryContainer"
+        ],
+        "onSecondary": [
+          "secondary"
+        ],
+        "onSecondaryContainer": [
+          "secondaryContainer"
+        ],
+        "onSurface": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "onSurfaceVariant": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "outline"
+        ],
+        "onTertiary": [
+          "tertiary"
+        ],
+        "onTertiaryContainer": [
+          "tertiaryContainer"
+        ],
+        "outline": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant"
+        ],
+        "primary": [
+          "onPrimary"
+        ],
+        "primaryContainer": [
+          "onPrimaryContainer"
+        ],
+        "secondary": [
+          "onSecondary"
+        ],
+        "secondaryContainer": [
+          "onSecondaryContainer"
+        ],
+        "surface": [
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "surfaceContainer": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "surfaceContainerHigh": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "surfaceContainerHighest": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "surfaceContainerLow": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "surfaceContainerLowest": [
+          "surface",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "tertiary": [
+          "onTertiary"
+        ],
+        "tertiaryContainer": [
+          "onTertiaryContainer"
+        ]
+      },
+      "minProperties": 1,
+      "properties": {
+        "onPrimary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onPrimaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onSecondary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onSecondaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onSurface": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onSurfaceVariant": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onTertiary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onTertiaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "outline": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "primary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "primaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "secondary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "secondaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surface": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surfaceContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surfaceContainerHigh": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surfaceContainerHighest": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surfaceContainerLow": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surfaceContainerLowest": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "tertiary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "tertiaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        }
+      },
+      "required": [],
+      "type": "object"
+    },
+    "variant": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "source": {
+                "const": "device"
+              }
+            }
+          },
+          "then": {
+            "not": {
+              "required": [
+                "roles"
+              ]
+            }
+          }
+        }
+      ],
+      "properties": {
+        "background": {
+          "$ref": "#/$defs/background"
+        },
+        "roles": {
+          "$ref": "#/$defs/roles"
+        },
+        "seed": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "seed",
+            "device"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "seed"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Preview only. The v1 appearance and portable media bounds are unchanged. Strict v2 label, component and motion overrides are additive. NFC, lexical integer, contrast, media and integrity checks also require scripts/check_catalog.py.",
+  "properties": {
+    "appearance": {
+      "additionalProperties": false,
+      "properties": {
+        "backdropOpacityPermille": {
+          "maximum": 180,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "cardOpacityPermille": {
+          "maximum": 1000,
+          "minimum": 900,
+          "type": "integer"
+        },
+        "cornerRadiusDp": {
+          "maximum": 32,
+          "minimum": 16,
+          "type": "integer"
+        },
+        "density": {
+          "enum": [
+            "compact",
+            "comfortable",
+            "spacious"
+          ],
+          "type": "string"
+        },
+        "dock": {
+          "enum": [
+            "mattePill",
+            "compactIndicator"
+          ],
+          "type": "string"
+        },
+        "emphasis": {
+          "enum": [
+            "normal",
+            "strong"
+          ],
+          "type": "string"
+        },
+        "font": {
+          "enum": [
+            "system",
+            "onest"
+          ],
+          "type": "string"
+        },
+        "hero": {
+          "enum": [
+            "cookie",
+            "squircle",
+            "rounded"
+          ],
+          "type": "string"
+        },
+        "motion": {
+          "enum": [
+            "normal",
+            "subtle",
+            "off"
+          ],
+          "type": "string"
+        },
+        "shapeFamily": {
+          "enum": [
+            "rounded",
+            "soft",
+            "expressive"
+          ],
+          "type": "string"
+        },
+        "spacingDp": {
+          "maximum": 24,
+          "minimum": 8,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "shapeFamily",
+        "density",
+        "dock",
+        "hero",
+        "font",
+        "emphasis",
+        "motion",
+        "cornerRadiusDp",
+        "spacingDp",
+        "cardOpacityPermille",
+        "backdropOpacityPermille"
+      ],
+      "type": "object"
+    },
+    "format": {
+      "const": "monetbox.theme"
+    },
+    "name": {
+      "maxLength": 64,
+      "minLength": 1,
+      "type": "string"
+    },
+    "personalization": {
+      "$ref": "#/$defs/personalization"
+    },
+    "schemaVersion": {
+      "const": 2
+    },
+    "variants": {
+      "additionalProperties": false,
+      "properties": {
+        "amoled": {
+          "$ref": "#/$defs/amoled"
+        },
+        "dark": {
+          "$ref": "#/$defs/variant"
+        },
+        "light": {
+          "$ref": "#/$defs/variant"
+        }
+      },
+      "required": [
+        "light",
+        "dark"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "format",
+    "schemaVersion",
+    "name",
+    "appearance",
+    "variants",
+    "personalization"
+  ],
+  "title": "MonetBox theme — preview v2",
+  "type": "object"
+}

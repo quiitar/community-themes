@@ -1,0 +1,1620 @@
+{
+  "$defs": {
+    "amoled": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "source": {
+                "const": "device"
+              }
+            }
+          },
+          "then": {
+            "not": {
+              "required": [
+                "roles"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "roles": {
+              "properties": {
+                "surface": {
+                  "const": "#000000"
+                },
+                "surfaceContainerLowest": {
+                  "const": "#000000"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "properties": {
+        "roles": {
+          "$ref": "#/$defs/roles"
+        },
+        "seed": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "seed",
+            "device"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "seed"
+      ],
+      "type": "object"
+    },
+    "background": {
+      "additionalProperties": false,
+      "properties": {
+        "bytes": {
+          "maximum": 524288,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "data": {
+          "contentEncoding": "base64",
+          "contentMediaType": "image/png",
+          "maxLength": 699052,
+          "minLength": 4,
+          "pattern": "^[A-Za-z0-9+/]+={0,2}$",
+          "type": "string"
+        },
+        "height": {
+          "maximum": 1600,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "mimeType": {
+          "const": "image/png"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "width": {
+          "maximum": 1600,
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "mimeType",
+        "bytes",
+        "sha256",
+        "width",
+        "height",
+        "data"
+      ],
+      "type": "object"
+    },
+    "componentDockIndicator": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "cornerRadiusDp": {
+          "maximum": 16,
+          "minimum": 12,
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "componentHero": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "connectedShape": {
+          "enum": [
+            "cookie",
+            "squircle",
+            "rounded"
+          ],
+          "type": "string"
+        },
+        "cookieAmplitudePermille": {
+          "maximum": 60,
+          "minimum": 30,
+          "type": "integer"
+        },
+        "cookieLobes": {
+          "maximum": 10,
+          "minimum": 6,
+          "type": "integer"
+        },
+        "gapDp": {
+          "maximum": 16,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "idleShape": {
+          "enum": [
+            "cookie",
+            "squircle",
+            "rounded"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "componentIsland": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "cornerRadiusDp": {
+          "maximum": 32,
+          "minimum": 16,
+          "type": "integer"
+        },
+        "gapDp": {
+          "maximum": 16,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "minRowHeightDp": {
+          "maximum": 72,
+          "minimum": 48,
+          "type": "integer"
+        },
+        "paddingDp": {
+          "maximum": 24,
+          "minimum": 8,
+          "type": "integer"
+        },
+        "seamDp": {
+          "maximum": 12,
+          "minimum": 4,
+          "type": "integer"
+        },
+        "shapeFamily": {
+          "enum": [
+            "rounded",
+            "soft",
+            "expressive"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "componentNodeRow": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "cornerRadiusDp": {
+          "maximum": 32,
+          "minimum": 16,
+          "type": "integer"
+        },
+        "gapDp": {
+          "maximum": 16,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "minRowHeightDp": {
+          "maximum": 72,
+          "minimum": 48,
+          "type": "integer"
+        },
+        "paddingDp": {
+          "maximum": 24,
+          "minimum": 8,
+          "type": "integer"
+        },
+        "shapeFamily": {
+          "enum": [
+            "rounded",
+            "soft",
+            "expressive"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "componentStandard": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "cornerRadiusDp": {
+          "maximum": 32,
+          "minimum": 16,
+          "type": "integer"
+        },
+        "gapDp": {
+          "maximum": 16,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "paddingDp": {
+          "maximum": 24,
+          "minimum": 8,
+          "type": "integer"
+        },
+        "shapeFamily": {
+          "enum": [
+            "rounded",
+            "soft",
+            "expressive"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "feedback": {
+      "additionalProperties": false,
+      "properties": {
+        "actions": {
+          "additionalProperties": false,
+          "properties": {
+            "adapters.detail": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "adapters.refresh": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "adapters.select": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "changelog.version": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.back": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.checkbox": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.copy": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.expand": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.generic": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.longPress": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.menu": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.picker": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.radio": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.slider": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.submit": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.switch": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "common.tap": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "device.copyHwid": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "device.headersExpand": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "device.importHwid": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "device.regenerateHwid": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.cancel": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.connect": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.connected": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.connectionTools": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.disconnect": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.disconnected": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.generic": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.pingTest": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.routePicker": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.routingMode": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.selectRoute": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.stop": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home.trafficDetails": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "nav.generic": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "nav.home": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "nav.servers": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "nav.settings": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "node.autoSelect": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "node.detail": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "node.menu": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "node.ping": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "node.pingAll": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "node.select": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "overlays.dialogCancel": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "overlays.generic": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "overlays.menuSelect": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "overlays.sheetDismiss": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "overlays.sheetOpen": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "overlays.sheetTab": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "servers.filter": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "servers.generic": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "servers.nodesTab": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "servers.search": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "servers.sourcesTab": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.accent": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.adapters": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.advanced": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.appearance": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.appearanceMode": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.connection": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.device": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.diagnostics": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.dynamicColor": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.generic": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.routing": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.studio": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings.updateChannel": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.add": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.detail": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.edit": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.importClipboard": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.importLink": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.importQr": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.menu": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.refreshAll": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.refreshOne": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.reorder": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "source.toggle": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.apply": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.browseCommunity": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.compare": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.create": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.editField": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.export": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.generic": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.import": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.preview": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.redo": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.reset": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.save": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.selectComponent": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.selectTheme": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio.undo": {
+              "$ref": "#/$defs/feedbackOverride"
+            }
+          },
+          "type": "object"
+        },
+        "clips": {
+          "additionalProperties": {
+            "$ref": "#/$defs/feedbackClip"
+          },
+          "maxProperties": 24,
+          "propertyNames": {
+            "maxLength": 64,
+            "minLength": 64,
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "type": "object"
+        },
+        "defaults": {
+          "$ref": "#/$defs/feedbackCue"
+        },
+        "groups": {
+          "additionalProperties": false,
+          "properties": {
+            "common": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "home": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "navigation": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "overlays": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "servers": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "settings": {
+              "$ref": "#/$defs/feedbackOverride"
+            },
+            "studio": {
+              "$ref": "#/$defs/feedbackOverride"
+            }
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "defaults",
+        "groups",
+        "actions",
+        "clips"
+      ],
+      "type": "object"
+    },
+    "feedbackClip": {
+      "additionalProperties": false,
+      "properties": {
+        "bytes": {
+          "maximum": 24044,
+          "minimum": 1004,
+          "type": "integer"
+        },
+        "data": {
+          "contentEncoding": "base64",
+          "contentMediaType": "audio/wav",
+          "maxLength": 32060,
+          "minLength": 1340,
+          "pattern": "^[A-Za-z0-9+/]+={0,2}$",
+          "type": "string"
+        },
+        "mimeType": {
+          "const": "audio/wav"
+        },
+        "sampleCount": {
+          "maximum": 12000,
+          "minimum": 480,
+          "type": "integer"
+        },
+        "sha256": {
+          "maxLength": 64,
+          "minLength": 64,
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "mimeType",
+        "bytes",
+        "sha256",
+        "sampleCount",
+        "data"
+      ],
+      "type": "object"
+    },
+    "feedbackCue": {
+      "additionalProperties": false,
+      "properties": {
+        "haptic": {
+          "$ref": "#/$defs/feedbackHaptic"
+        },
+        "sound": {
+          "$ref": "#/$defs/feedbackSound"
+        }
+      },
+      "type": "object"
+    },
+    "feedbackHaptic": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "const": "off"
+            }
+          },
+          "required": [
+            "mode"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "const": "system"
+            }
+          },
+          "required": [
+            "mode"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "const": "preset"
+            },
+            "preset": {
+              "enum": [
+                "selection",
+                "lightImpact",
+                "mediumImpact",
+                "heavyImpact"
+              ],
+              "type": "string"
+            }
+          },
+          "required": [
+            "mode",
+            "preset"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "const": "pattern"
+            },
+            "pulses": {
+              "$ref": "#/$defs/feedbackPulses"
+            }
+          },
+          "required": [
+            "mode",
+            "pulses"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "feedbackOverride": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "haptic": {
+          "$ref": "#/$defs/feedbackHaptic"
+        },
+        "sound": {
+          "$ref": "#/$defs/feedbackSound"
+        }
+      },
+      "type": "object"
+    },
+    "feedbackPulses": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "p1": {
+              "additionalProperties": false,
+              "properties": {
+                "amplitudePermille": {
+                  "maximum": 1000,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "durationMs": {
+                  "maximum": 180,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "gapAfterMs": {
+                  "maximum": 0,
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "durationMs",
+                "gapAfterMs",
+                "amplitudePermille"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "p1"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "p1": {
+              "additionalProperties": false,
+              "properties": {
+                "amplitudePermille": {
+                  "maximum": 1000,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "durationMs": {
+                  "maximum": 180,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "gapAfterMs": {
+                  "maximum": 180,
+                  "minimum": 1,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "durationMs",
+                "gapAfterMs",
+                "amplitudePermille"
+              ],
+              "type": "object"
+            },
+            "p2": {
+              "additionalProperties": false,
+              "properties": {
+                "amplitudePermille": {
+                  "maximum": 1000,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "durationMs": {
+                  "maximum": 180,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "gapAfterMs": {
+                  "maximum": 0,
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "durationMs",
+                "gapAfterMs",
+                "amplitudePermille"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "p1",
+            "p2"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "p1": {
+              "additionalProperties": false,
+              "properties": {
+                "amplitudePermille": {
+                  "maximum": 1000,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "durationMs": {
+                  "maximum": 180,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "gapAfterMs": {
+                  "maximum": 180,
+                  "minimum": 1,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "durationMs",
+                "gapAfterMs",
+                "amplitudePermille"
+              ],
+              "type": "object"
+            },
+            "p2": {
+              "additionalProperties": false,
+              "properties": {
+                "amplitudePermille": {
+                  "maximum": 1000,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "durationMs": {
+                  "maximum": 180,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "gapAfterMs": {
+                  "maximum": 180,
+                  "minimum": 1,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "durationMs",
+                "gapAfterMs",
+                "amplitudePermille"
+              ],
+              "type": "object"
+            },
+            "p3": {
+              "additionalProperties": false,
+              "properties": {
+                "amplitudePermille": {
+                  "maximum": 1000,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "durationMs": {
+                  "maximum": 180,
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "gapAfterMs": {
+                  "maximum": 0,
+                  "minimum": 0,
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "durationMs",
+                "gapAfterMs",
+                "amplitudePermille"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "feedbackSound": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "const": "off"
+            }
+          },
+          "required": [
+            "mode"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "const": "system"
+            }
+          },
+          "required": [
+            "mode"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "earcon": {
+              "enum": [
+                "tick",
+                "pop",
+                "confirm",
+                "soft"
+              ],
+              "type": "string"
+            },
+            "mode": {
+              "const": "builtIn"
+            },
+            "volumePermille": {
+              "maximum": 1000,
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "mode",
+            "earcon",
+            "volumePermille"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "const": "clip"
+            },
+            "sha256": {
+              "maxLength": 64,
+              "minLength": 64,
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "volumePermille": {
+              "maximum": 1000,
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "mode",
+            "sha256",
+            "volumePermille"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "localizedLabel20": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "en": {
+          "maxLength": 20,
+          "minLength": 1,
+          "type": "string"
+        },
+        "ru": {
+          "maxLength": 20,
+          "minLength": 1,
+          "type": "string"
+        },
+        "zh": {
+          "maxLength": 20,
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "localizedLabel32": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "en": {
+          "maxLength": 32,
+          "minLength": 1,
+          "type": "string"
+        },
+        "ru": {
+          "maxLength": 32,
+          "minLength": 1,
+          "type": "string"
+        },
+        "zh": {
+          "maxLength": 32,
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "motionRefresh": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "durationPermille": {
+          "maximum": 1250,
+          "minimum": 750,
+          "type": "integer"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "intensityPermille": {
+          "maximum": 1000,
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "motionSpatial": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "durationPermille": {
+          "maximum": 1250,
+          "minimum": 750,
+          "type": "integer"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "intensityPermille": {
+          "maximum": 1000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "spatialStyle": {
+          "enum": [
+            "spring",
+            "settle"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "personalization": {
+      "additionalProperties": false,
+      "properties": {
+        "components": {
+          "additionalProperties": false,
+          "properties": {
+            "card": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "dockIndicator": {
+              "$ref": "#/$defs/componentDockIndicator"
+            },
+            "dockSurface": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "hero": {
+              "$ref": "#/$defs/componentHero"
+            },
+            "island": {
+              "$ref": "#/$defs/componentIsland"
+            },
+            "nodeRow": {
+              "$ref": "#/$defs/componentNodeRow"
+            },
+            "routeCard": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "sheet": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "snack": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "sourceCard": {
+              "$ref": "#/$defs/componentStandard"
+            },
+            "titlePill": {
+              "$ref": "#/$defs/componentStandard"
+            }
+          },
+          "type": "object"
+        },
+        "labels": {
+          "additionalProperties": false,
+          "properties": {
+            "home.connectAlias": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "home.disconnectAlias": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "nav.home": {
+              "$ref": "#/$defs/localizedLabel20"
+            },
+            "nav.servers": {
+              "$ref": "#/$defs/localizedLabel20"
+            },
+            "nav.settings": {
+              "$ref": "#/$defs/localizedLabel20"
+            },
+            "servers.tabNodes": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "servers.tabSources": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "settings.appearance": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "settings.studio": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "source.addAlias": {
+              "$ref": "#/$defs/localizedLabel32"
+            },
+            "source.refreshAlias": {
+              "$ref": "#/$defs/localizedLabel32"
+            }
+          },
+          "type": "object"
+        },
+        "motion": {
+          "additionalProperties": false,
+          "properties": {
+            "expand": {
+              "$ref": "#/$defs/motionSpatial"
+            },
+            "hero": {
+              "$ref": "#/$defs/motionSpatial"
+            },
+            "nav": {
+              "$ref": "#/$defs/motionSpatial"
+            },
+            "press": {
+              "$ref": "#/$defs/motionSpatial"
+            },
+            "refresh": {
+              "$ref": "#/$defs/motionRefresh"
+            },
+            "reorder": {
+              "$ref": "#/$defs/motionSpatial"
+            },
+            "sheets": {
+              "$ref": "#/$defs/motionSpatial"
+            }
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "labels",
+        "components",
+        "motion"
+      ],
+      "type": "object"
+    },
+    "roles": {
+      "additionalProperties": false,
+      "dependentRequired": {
+        "onPrimary": [
+          "primary"
+        ],
+        "onPrimaryContainer": [
+          "primaryContainer"
+        ],
+        "onSecondary": [
+          "secondary"
+        ],
+        "onSecondaryContainer": [
+          "secondaryContainer"
+        ],
+        "onSurface": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "onSurfaceVariant": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "outline"
+        ],
+        "onTertiary": [
+          "tertiary"
+        ],
+        "onTertiaryContainer": [
+          "tertiaryContainer"
+        ],
+        "outline": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant"
+        ],
+        "primary": [
+          "onPrimary"
+        ],
+        "primaryContainer": [
+          "onPrimaryContainer"
+        ],
+        "secondary": [
+          "onSecondary"
+        ],
+        "secondaryContainer": [
+          "onSecondaryContainer"
+        ],
+        "surface": [
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "surfaceContainer": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "surfaceContainerHigh": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "surfaceContainerHighest": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "surfaceContainerLow": [
+          "surface",
+          "surfaceContainerLowest",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "surfaceContainerLowest": [
+          "surface",
+          "surfaceContainerLow",
+          "surfaceContainer",
+          "surfaceContainerHigh",
+          "surfaceContainerHighest",
+          "onSurface",
+          "onSurfaceVariant",
+          "outline"
+        ],
+        "tertiary": [
+          "onTertiary"
+        ],
+        "tertiaryContainer": [
+          "onTertiaryContainer"
+        ]
+      },
+      "minProperties": 1,
+      "properties": {
+        "onPrimary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onPrimaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onSecondary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onSecondaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onSurface": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onSurfaceVariant": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onTertiary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "onTertiaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "outline": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "primary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "primaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "secondary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "secondaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surface": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surfaceContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surfaceContainerHigh": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surfaceContainerHighest": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surfaceContainerLow": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "surfaceContainerLowest": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "tertiary": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "tertiaryContainer": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        }
+      },
+      "required": [],
+      "type": "object"
+    },
+    "variant": {
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "source": {
+                "const": "device"
+              }
+            }
+          },
+          "then": {
+            "not": {
+              "required": [
+                "roles"
+              ]
+            }
+          }
+        }
+      ],
+      "properties": {
+        "background": {
+          "$ref": "#/$defs/background"
+        },
+        "roles": {
+          "$ref": "#/$defs/roles"
+        },
+        "seed": {
+          "pattern": "^#[0-9A-F]{6}$",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "seed",
+            "device"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "seed"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Local feedback reference only; exact lexical budgets, pulse duration sum, clip digest, canonical WAV, reference integrity, total bytes and all v1/v2 safety checks additionally require scripts/check_catalog.py.",
+  "properties": {
+    "appearance": {
+      "additionalProperties": false,
+      "properties": {
+        "backdropOpacityPermille": {
+          "maximum": 180,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "cardOpacityPermille": {
+          "maximum": 1000,
+          "minimum": 900,
+          "type": "integer"
+        },
+        "cornerRadiusDp": {
+          "maximum": 32,
+          "minimum": 16,
+          "type": "integer"
+        },
+        "density": {
+          "enum": [
+            "compact",
+            "comfortable",
+            "spacious"
+          ],
+          "type": "string"
+        },
+        "dock": {
+          "enum": [
+            "mattePill",
+            "compactIndicator"
+          ],
+          "type": "string"
+        },
+        "emphasis": {
+          "enum": [
+            "normal",
+            "strong"
+          ],
+          "type": "string"
+        },
+        "font": {
+          "enum": [
+            "system",
+            "onest"
+          ],
+          "type": "string"
+        },
+        "hero": {
+          "enum": [
+            "cookie",
+            "squircle",
+            "rounded"
+          ],
+          "type": "string"
+        },
+        "motion": {
+          "enum": [
+            "normal",
+            "subtle",
+            "off"
+          ],
+          "type": "string"
+        },
+        "shapeFamily": {
+          "enum": [
+            "rounded",
+            "soft",
+            "expressive"
+          ],
+          "type": "string"
+        },
+        "spacingDp": {
+          "maximum": 24,
+          "minimum": 8,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "shapeFamily",
+        "density",
+        "dock",
+        "hero",
+        "font",
+        "emphasis",
+        "motion",
+        "cornerRadiusDp",
+        "spacingDp",
+        "cardOpacityPermille",
+        "backdropOpacityPermille"
+      ],
+      "type": "object"
+    },
+    "feedback": {
+      "$ref": "#/$defs/feedback"
+    },
+    "format": {
+      "const": "monetbox.theme"
+    },
+    "name": {
+      "maxLength": 64,
+      "minLength": 1,
+      "type": "string"
+    },
+    "personalization": {
+      "$ref": "#/$defs/personalization"
+    },
+    "schemaVersion": {
+      "const": 3
+    },
+    "variants": {
+      "additionalProperties": false,
+      "properties": {
+        "amoled": {
+          "$ref": "#/$defs/amoled"
+        },
+        "dark": {
+          "$ref": "#/$defs/variant"
+        },
+        "light": {
+          "$ref": "#/$defs/variant"
+        }
+      },
+      "required": [
+        "light",
+        "dark"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "format",
+    "schemaVersion",
+    "name",
+    "appearance",
+    "variants",
+    "personalization",
+    "feedback"
+  ],
+  "title": "MonetBox theme \u2014 preview reference v3",
+  "type": "object"
+}

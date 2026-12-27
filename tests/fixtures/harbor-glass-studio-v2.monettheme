@@ -1,0 +1,167 @@
+{
+  "format": "monetbox.theme",
+  "schemaVersion": 2,
+  "name": "Harbor Glass · Studio",
+  "appearance": {
+    "shapeFamily": "expressive",
+    "cornerRadiusDp": 26,
+    "density": "comfortable",
+    "spacingDp": 12,
+    "dock": "mattePill",
+    "hero": "cookie",
+    "font": "onest",
+    "emphasis": "normal",
+    "motion": "subtle",
+    "cardOpacityPermille": 1000,
+    "backdropOpacityPermille": 120
+  },
+  "variants": {
+    "light": {
+      "source": "seed",
+      "seed": "#176C78",
+      "roles": {
+        "surface": "#F6FBFC",
+        "surfaceContainerLowest": "#FFFFFF",
+        "surfaceContainerLow": "#EDF5F6",
+        "surfaceContainer": "#E6F0F1",
+        "surfaceContainerHigh": "#DFEAEC",
+        "surfaceContainerHighest": "#D8E4E6",
+        "onSurface": "#17292C",
+        "onSurfaceVariant": "#3E575A",
+        "outline": "#4F676A",
+        "primary": "#00545D",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#C3ECF1",
+        "onPrimaryContainer": "#07333A",
+        "secondary": "#4C5F3A",
+        "onSecondary": "#FFFFFF",
+        "secondaryContainer": "#DCE9CB",
+        "onSecondaryContainer": "#203417",
+        "tertiary": "#73531F",
+        "onTertiary": "#FFFFFF",
+        "tertiaryContainer": "#F7E3BA",
+        "onTertiaryContainer": "#382505"
+      },
+      "background": {
+        "mimeType": "image/png",
+        "bytes": 73,
+        "sha256": "ab3c570f8519c28b2175396673e224d89f20b836b2f121c3eaa5183eca2a135d",
+        "width": 2,
+        "height": 2,
+        "data": "iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAAEElEQVR4nGMILe8AIgYIBQAkcgVRYcxZygAAAABJRU5ErkJggg=="
+      }
+    },
+    "dark": {
+      "source": "seed",
+      "seed": "#86D4DE",
+      "roles": {
+        "surface": "#121D20",
+        "surfaceContainerLowest": "#101B1D",
+        "surfaceContainerLow": "#172629",
+        "surfaceContainer": "#1D2D30",
+        "surfaceContainerHigh": "#233336",
+        "surfaceContainerHighest": "#293B3E",
+        "onSurface": "#EAF6F7",
+        "onSurfaceVariant": "#C6D8DB",
+        "outline": "#B0C7CA",
+        "primary": "#8CDBE3",
+        "onPrimary": "#0B363B",
+        "primaryContainer": "#1D4D52",
+        "onPrimaryContainer": "#D6F5F7",
+        "secondary": "#B6D49C",
+        "onSecondary": "#233518",
+        "secondaryContainer": "#3A502B",
+        "onSecondaryContainer": "#E3F3D0",
+        "tertiary": "#E9C98F",
+        "onTertiary": "#49320D",
+        "tertiaryContainer": "#60471B",
+        "onTertiaryContainer": "#F9E5BC"
+      },
+      "background": {
+        "mimeType": "image/png",
+        "bytes": 74,
+        "sha256": "b5de1f185f135af20f503c3c9712f38d87f92a074ce5f79499db678c6aef317b",
+        "width": 2,
+        "height": 2,
+        "data": "iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAYAAABytg0kAAAAEUlEQVR4nGMQUDL+D8IMMAYALGYFkeNaTCoAAAAASUVORK5CYII="
+      }
+    },
+    "amoled": {
+      "source": "seed",
+      "seed": "#86D4DE",
+      "roles": {
+        "surface": "#000000",
+        "surfaceContainerLowest": "#000000",
+        "surfaceContainerLow": "#101B1D",
+        "surfaceContainer": "#162326",
+        "surfaceContainerHigh": "#1D3034",
+        "surfaceContainerHighest": "#23383B",
+        "onSurface": "#EAF6F7",
+        "onSurfaceVariant": "#C6D8DB",
+        "outline": "#B0C7CA",
+        "primary": "#8CDBE3",
+        "onPrimary": "#0B363B",
+        "primaryContainer": "#1D4D52",
+        "onPrimaryContainer": "#D6F5F7",
+        "secondary": "#B6D49C",
+        "onSecondary": "#233518",
+        "secondaryContainer": "#3A502B",
+        "onSecondaryContainer": "#E3F3D0",
+        "tertiary": "#E9C98F",
+        "onTertiary": "#49320D",
+        "tertiaryContainer": "#60471B",
+        "onTertiaryContainer": "#F9E5BC"
+      }
+    }
+  },
+  "personalization": {
+    "labels": {
+      "nav.home": {
+        "en": "My home",
+        "ru": "Мой экран",
+        "zh": "我的首页"
+      },
+      "home.connectAlias": {
+        "en": "Go online",
+        "ru": "В путь",
+        "zh": "畅连"
+      },
+      "settings.studio": {
+        "en": "Studio",
+        "ru": "Студия",
+        "zh": "主题工作室"
+      }
+    },
+    "components": {
+      "card": {
+        "shapeFamily": "soft",
+        "cornerRadiusDp": 32,
+        "paddingDp": 18
+      },
+      "island": {
+        "seamDp": 8,
+        "minRowHeightDp": 48
+      },
+      "dockIndicator": {
+        "cornerRadiusDp": 14
+      },
+      "hero": {
+        "idleShape": "rounded",
+        "connectedShape": "cookie",
+        "cookieLobes": 10,
+        "cookieAmplitudePermille": 60
+      }
+    },
+    "motion": {
+      "press": {
+        "enabled": true,
+        "durationPermille": 750,
+        "intensityPermille": 800,
+        "spatialStyle": "settle"
+      },
+      "refresh": {
+        "enabled": false
+      }
+    }
+  }
+}
