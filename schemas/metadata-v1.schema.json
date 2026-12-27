@@ -8,7 +8,7 @@
       "type": "string"
     },
     "license": {
-      "const": "MIT"
+      "const": "AGPL-3.0-only"
     }
   },
   "required": [

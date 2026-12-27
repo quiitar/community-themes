@@ -223,7 +223,7 @@ class CatalogTests(unittest.TestCase):
         loc = self.root / "themes" / slug
         loc.mkdir()
         (loc / "theme.monettheme").write_bytes(encode(theme()))
-        (loc / "metadata.json").write_bytes(encode({"author": "Demo author", "license": "MIT"}))
+        (loc / "metadata.json").write_bytes(encode({"author": "Demo author", "license": "AGPL-3.0-only"}))
         (loc / "preview.png").write_bytes(png())
         return loc
 
@@ -254,7 +254,7 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaises(c.ValidationError):
             c.generate_catalog(self.root)
         (loc / "evil.py").unlink()
-        (loc / "metadata.json").write_bytes(encode({"author": "A", "license": "MIT", "url": "bad"}))
+        (loc / "metadata.json").write_bytes(encode({"author": "A", "license": "AGPL-3.0-only", "url": "bad"}))
         with self.assertRaises(c.ValidationError):
             c.generate_catalog(self.root)
 

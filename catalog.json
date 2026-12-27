@@ -6,7 +6,7 @@
     {
       "author": "MonetBox contributors",
       "id": "harbor-glass",
-      "license": "MIT",
+      "license": "AGPL-3.0-only",
       "name": "Harbor Glass",
       "package": {
         "bytes": 3055,

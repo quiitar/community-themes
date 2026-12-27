@@ -1,6 +1,6 @@
 <div align="center">
 
-# MonetBox · Темы сообщества
+<h1><img src="docs/branding/readme-cover.svg" width="100%" alt="Community Themes"></h1>
 
 **Твоё подключение. Твои цвета.**
 
@@ -9,6 +9,8 @@
 [English](README.md) · **Русский** · [简体中文](README.zh-CN.md)
 
 [MonetBox](https://github.com/quiitar/MonetBox) · [Формат v1](docs/FORMAT.ru.md) · [Как добавить тему](docs/CONTRIBUTING.ru.md)
+
+<p><img src="https://img.shields.io/badge/Preview-v1-587377?style=flat-square" alt="Предварительный формат"> <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-925A47?style=flat-square" alt="AGPL-3.0-only"></a></p>
 
 </div>
 
@@ -55,8 +57,16 @@ python3 -B -m unittest discover -s tests -v
 - [Схема авторства](schemas/metadata-v1.schema.json)
 - [Схема каталога](schemas/catalog-v1.schema.json)
 
+## Проекты MonetBox
+
+| Проект | Что внутри |
+| --- | --- |
+| [MonetBox](https://github.com/quiitar/MonetBox) | Клиент для Android и стабильные APK. |
+| [Community Payloads](https://github.com/quiitar/community-payloads) | Адаптеры HTTP-запросов к подпискам и опубликованный каталог. |
+| **Community Themes** | Галерея примеров и предварительная спецификация переносимых профилей оформления. |
+
 ## Лицензия
 
-[MIT](LICENSE) · [Авторство](docs/ATTRIBUTION.ru.md)
+[AGPL-3.0-only](LICENSE) · [Авторство](docs/ATTRIBUTION.ru.md)
 
 Загружай только собственные материалы или материалы, которые вправе распространять на условиях этой лицензии. Проверка каталога не заменяет безопасную проверку на стороне приложения: перед будущим применением темы нужны локальная проверка, просмотр и явное согласие пользователя.

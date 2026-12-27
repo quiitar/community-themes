@@ -18,14 +18,14 @@ themes/<theme-id>/
 ```
 
 - `theme.monettheme`: strict UTF-8 JSON per [Format v1](docs/FORMAT.md).
-- `metadata.json`: exactly `{"author":"Your public name","license":"MIT"}`. Use a public pseudonym if preferred; no email address, link or personal path.
+- `metadata.json`: exactly `{"author":"Your public name","license":"AGPL-3.0-only"}`. Use a public pseudonym if preferred; no email address, link or personal path.
 - `preview.png`: your own static, canonical RGB/RGBA8 PNG, maximum 256 KiB, 960 px per side and 600,000 pixels. Show the actual declared variants; label design illustrations, not real app screenshots. No private data, copied brand assets or metadata.
 
 No directories, symlinks, executables, archives, remote asset addresses, build hooks or extra files inside a theme directory. Use a new ID for a distinct profile. Change an existing theme only with its author's approval; no duplicate or case-variant IDs. The portable theme itself does not carry a local profile ID.
 
 ## Checklist
 
-- [ ] The submission is original or I have permission to license every part under MIT.
+- [ ] The submission is original or I have permission to license every part under AGPL-3.0-only.
 - [ ] Light and dark variants are intentionally designed; AMOLED, if provided, is black.
 - [ ] Text and paired colors contrast by at least 4.5:1 on supplied surfaces.
 - [ ] Settings preserve system text scaling, reduced motion and 48 dp targets in the future app.

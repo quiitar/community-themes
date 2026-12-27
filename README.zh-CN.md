@@ -1,6 +1,6 @@
 <div align="center">
 
-# MonetBox · 社区主题
+<h1><img src="docs/branding/readme-cover.svg" width="100%" alt="Community Themes"></h1>
 
 **你的连接，你的色彩。**
 
@@ -9,6 +9,8 @@
 [English](README.md) · [Русский](README.ru.md) · **简体中文**
 
 [MonetBox](https://github.com/quiitar/MonetBox) · [格式 v1](docs/FORMAT.zh-CN.md) · [贡献主题](docs/CONTRIBUTING.zh-CN.md)
+
+<p><img src="https://img.shields.io/badge/Preview-v1-587377?style=flat-square" alt="格式预览"> <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-925A47?style=flat-square" alt="AGPL-3.0-only"></a></p>
 
 </div>
 
@@ -55,8 +57,16 @@ python3 -B -m unittest discover -s tests -v
 - [作者署名的 JSON Schema](schemas/metadata-v1.schema.json)
 - [目录索引的 JSON Schema](schemas/catalog-v1.schema.json)
 
+## MonetBox 项目
+
+| 项目 | 内容 |
+| --- | --- |
+| [MonetBox](https://github.com/quiitar/MonetBox) | Android 客户端与稳定版 APK。 |
+| [Community Payloads](https://github.com/quiitar/community-payloads) | 订阅请求适配器与已发布的目录。 |
+| **Community Themes** | 外观配置画廊与便携主题格式预览。 |
+
 ## 许可证
 
-[MIT](LICENSE) · [作者署名与归属](docs/ATTRIBUTION.zh-CN.md)
+[AGPL-3.0-only](LICENSE) · [作者署名与归属](docs/ATTRIBUTION.zh-CN.md)
 
 只提交原创材料，或你已获准按本仓库许可证分发的材料。社区审核不构成安全保证。未来的应用必须在本地验证和预览主题，并在应用主题前取得用户明确同意。

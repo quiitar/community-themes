@@ -1,6 +1,6 @@
 <div align="center">
 
-# MonetBox · Community Themes
+<h1><img src="docs/branding/readme-cover.svg" width="100%" alt="Community Themes"></h1>
 
 **Your connection, in your colors.**
 
@@ -9,6 +9,8 @@ A community gallery for personal appearance profiles.
 **English** · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
 
 [MonetBox](https://github.com/quiitar/MonetBox) · [Format v1](docs/FORMAT.md) · [Contribute](CONTRIBUTING.md)
+
+<p><img src="https://img.shields.io/badge/Preview-v1-587377?style=flat-square" alt="Format preview"> <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-925A47?style=flat-square" alt="AGPL-3.0-only"></a></p>
 
 </div>
 
@@ -55,8 +57,16 @@ No packages to install, no secrets, no service to start. The same read-only chec
 - [Attribution schema](schemas/metadata-v1.schema.json)
 - [Catalog schema](schemas/catalog-v1.schema.json)
 
+## MonetBox projects
+
+| Project | What you’ll find |
+| --- | --- |
+| [MonetBox](https://github.com/quiitar/MonetBox) | Android client and stable APK releases. |
+| [Community Payloads](https://github.com/quiitar/community-payloads) | Subscription request adapters and the published catalog. |
+| **Community Themes** | Preview gallery and specification for portable appearance profiles. |
+
 ## License
 
-[MIT](LICENSE) · [Attribution](ATTRIBUTION.md)
+[AGPL-3.0-only](LICENSE) · [Attribution](ATTRIBUTION.md)
 
 Only submit original material or material you have permission to distribute under the repository license. Community review is not a security guarantee. A future app must validate and preview a theme locally and require explicit approval before applying it.

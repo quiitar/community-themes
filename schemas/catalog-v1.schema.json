@@ -28,7 +28,7 @@
             "type": "string"
           },
           "license": {
-            "const": "MIT"
+            "const": "AGPL-3.0-only"
           },
           "name": {
             "maxLength": 64,

@@ -313,7 +313,7 @@ def generate_catalog(root):
             metadata = strict_json(read_file(loc / "metadata.json", MAX_METADATA_BYTES), MAX_METADATA_BYTES)
             exact_keys(metadata, ("author", "license"), label="metadata")
             plain_text(metadata["author"], 80, "author")
-            require(metadata["license"] == "MIT", "metadata: unsupported license")
+            require(metadata["license"] == "AGPL-3.0-only", "metadata: unsupported license")
             preview_path = loc / "preview.png"
             preview = read_file(preview_path, MAX_PREVIEW_BYTES)
             width, height = validate_png(preview, byte_limit=MAX_PREVIEW_BYTES,
