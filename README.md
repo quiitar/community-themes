@@ -15,7 +15,13 @@ A community gallery for personal appearance profiles.
 </div>
 
 > [!IMPORTANT]
-> **Format preview, not an app feature yet.** Theme Studio and community installation are not implemented or supported by a released MonetBox build at this stage. These examples define a proposed portable format; it may change before compatibility is guaranteed. Don't treat a downloaded file as installable today.
+> **Format v1 preview, not a stable app feature.** The current stable MonetBox APK does not support Theme Studio or community theme installation. The public gallery contains v1 format examples only; don’t treat a downloaded file as ready to install.
+
+## What’s in development
+
+The [Theme Studio development guide](https://github.com/quiitar/MonetBox/blob/main/docs/THEME_STUDIO.md) explains the visual editor, preview, save and apply workflow. Personal sounds, vibration and per-action feedback (format v3) are also in development. These feedback packages are not published or accepted by the current v1 catalog. Feedback approval is local to the device and applied revision, never transferred with a theme.
+
+For subscription compatibility, use [Community Payloads](https://github.com/quiitar/community-payloads). A `.monettheme` changes appearance; it does not contain an adapter, a subscription or network credentials.
 
 ## Gallery
 
