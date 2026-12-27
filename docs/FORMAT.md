@@ -1,5 +1,9 @@
 # Portable MonetBox theme · preview v1
 
+**English** · [Русский](FORMAT.ru.md) · [简体中文](FORMAT.zh-CN.md)
+
+[Back to gallery](../README.md) · [Contributing](../CONTRIBUTING.md) · [License and attribution](../ATTRIBUTION.md)
+
 **Status:** draft proposal, not a stable app API. The format may change before Theme Studio ships. Current released builds are not claimed to read it. The [strict reference checker](../scripts/check_catalog.py) is authoritative for acceptance into this preview catalog; the [JSON Schema](../schemas/monettheme-v1.schema.json) describes shape and simple bounds. Validators must not fetch anything from a schema URL. An app implementation must independently enforce the same or stricter constraints and validate its fully composed theme.
 
 ## 1. Envelope

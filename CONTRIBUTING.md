@@ -1,4 +1,8 @@
-# Contributing / Как добавить тему
+# Contributing
+
+**English** · [Русский](docs/CONTRIBUTING.ru.md) · [简体中文](docs/CONTRIBUTING.zh-CN.md)
+
+[Back to gallery](README.md) · [Preview format](docs/FORMAT.md) · [License and attribution](ATTRIBUTION.md)
 
 This repository accepts **declarative appearance data only**. Submissions are manually reviewed, not automatically installed or published to users. The project is at **preview-format** stage.
 
@@ -38,16 +42,8 @@ git diff -- catalog.json
 
 Open a pull request describing your palette and the intended modes. Maintainers review the source, preview, licensing, accessibility and exact generated index; passing CI is necessary, not sufficient. Format/validation changes require a separate reviewed PR. Never weaken a validator simply to admit a theme.
 
-## По-русски
-
-1. Создай папку `themes/<уникальный-id>/` с тремя указанными файлами.
-2. Опиши только оформление. Используй собственные изображения и палитры, без паролей, ссылок, сетевых настроек и персональных данных.
-3. Для светлой, тёмной и AMOLED-версии подбери читаемые цветовые пары. Не имитируй скриншоты ещё не реализованной функции.
-4. Укажи публичное имя автора и лицензию MIT, прогони команды проверки.
-5. Открой PR. Модератор проверит содержимое, авторство и соответствие формату.
-
-Не добавляй скрипты, архивы, SVG, GIF, ссылки на внешние картинки и лишние файлы. Студия тем пока не выпущена; каталог не обещает установку или автоматическую доставку обновлений.
-
-### Maintainer review boundary
+## Maintainer review boundary
 
 A green pull-request check is a useful signal, not an authorization to merge or install a theme. Contributions that change the validator, schemas, tests, catalog-generation logic, workflow files or licensing must be separate from a theme submission and reviewed by the maintainer against the previously trusted revision. Theme authors should edit only their own new theme directory and the regenerated catalog. Never add write permissions, secrets, privileged workflow triggers or deployment from untrusted pull requests. The CODEOWNERS file requests maintainer review; mandatory review and status checks are repository settings, not enforced by this file alone.
+
+When the format or contributor guidance changes, update the English, Russian and Simplified Chinese documents together. For format acceptance, the reference checker remains authoritative in every language.

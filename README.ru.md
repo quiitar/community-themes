@@ -1,12 +1,14 @@
 <div align="center">
 
-# MonetBox · Community Themes
+# MonetBox · Темы сообщества
 
 **Твоё подключение. Твои цвета.**
 
 Галерея пользовательских профилей оформления.
 
-[English](README.md) · [MonetBox](https://github.com/quiitar/MonetBox) · [Формат v1](docs/FORMAT.md) · [Как добавить тему](CONTRIBUTING.md)
+[English](README.md) · **Русский** · [简体中文](README.zh-CN.md)
+
+[MonetBox](https://github.com/quiitar/MonetBox) · [Формат v1](docs/FORMAT.ru.md) · [Как добавить тему](docs/CONTRIBUTING.ru.md)
 
 </div>
 
@@ -36,9 +38,9 @@
 
 ## Создать свою тему
 
-1. Прочитай [описание предварительного формата](docs/FORMAT.md) и возьми [демонстрационную тему](themes/harbor-glass/theme.monettheme) за основу.
+1. Прочитай [описание предварительного формата](docs/FORMAT.ru.md) и возьми [демонстрационную тему](themes/harbor-glass/theme.monettheme) за основу.
 2. Придумай уникальный идентификатор, название, свои цвета и параметры оформления.
-3. Добавь три файла по [правилам публикации](CONTRIBUTING.md).
+3. Добавь три файла по [правилам публикации](docs/CONTRIBUTING.ru.md).
 4. Запусти локальные проверки и отправь тему на модерацию.
 
 ```sh
@@ -55,6 +57,6 @@ python3 -B -m unittest discover -s tests -v
 
 ## Лицензия
 
-[MIT](LICENSE) · [Авторство](ATTRIBUTION.md)
+[MIT](LICENSE) · [Авторство](docs/ATTRIBUTION.ru.md)
 
 Загружай только собственные материалы или материалы, которые вправе распространять на условиях этой лицензии. Проверка каталога не заменяет безопасную проверку на стороне приложения: перед будущим применением темы нужны локальная проверка, просмотр и явное согласие пользователя.

@@ -6,7 +6,9 @@
 
 A community gallery for personal appearance profiles.
 
-[Русский](README.ru.md) · [MonetBox](https://github.com/quiitar/MonetBox) · [Format v1](docs/FORMAT.md) · [Contribute](CONTRIBUTING.md)
+**English** · [Русский](README.ru.md) · [简体中文](README.zh-CN.md)
+
+[MonetBox](https://github.com/quiitar/MonetBox) · [Format v1](docs/FORMAT.md) · [Contribute](CONTRIBUTING.md)
 
 </div>
 
